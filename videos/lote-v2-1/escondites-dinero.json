@@ -1,0 +1,20 @@
+{
+ "modelo": "eleven_multilingual_v2",
+ "prefijo": "",
+ "titulo": "5 escondites con dinero que casi nadie encuentra (V2 · escenario completo · voz Isaac)",
+ "escenas": [
+  {"tipo": "cartoon", "accion": "es_hook", "dur": 3.2, "voz": "¿Cinco escondites con dinero que casi nadie encuentra?"},
+  {"tipo": "cartoon", "accion": "es_loro", "dur": 3.8, "voz": "Uno: detrás del loro de Three Sheets hay mil trescientos dólares."},
+  {"tipo": "cartoon", "accion": "es_lab", "dur": 3.4, "voz": "Dos: el laboratorio de cangrejos esconde una caja fuerte."},
+  {"tipo": "cartoon", "accion": "es_carta", "dur": 3.2, "voz": "Tres: la carta dorada de Belville vale seis mil."},
+  {"tipo": "cartoon", "accion": "es_naufragio", "dur": 3.4, "voz": "Cuatro: los naufragios de Kenton pagan hasta cuatro mil."},
+  {"tipo": "cartoon", "accion": "es_barco", "dur": 4.0, "voz": "Cinco: barco que explota, paquetes que pitan. Ojo con los tiburones."},
+  {"tipo": "cartoon", "accion": "es_cierre", "dur": 2.6, "voz": "Guárdalo. ¿Cuál vas primero?"},
+  {"tipo": "end", "dur": 2.0}
+ ],
+ "cola": 1.4,
+ "sin_panel_sub": true,
+ "sin_logo_esquina": true,
+ "escenario_completo": true,
+ "voz_id": "QmPfzE500cXXHM9uQKGc"
+}
