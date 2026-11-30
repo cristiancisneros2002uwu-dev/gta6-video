@@ -13,6 +13,11 @@
 - Nunca decir el enlace en la voz ni deletrear el dominio ("guía completa en gta6encyclopedia.com"). El cierre hablado termina con una pregunta al público.
 - El enlace solo se ve en el logo del cierre final y en el caption.
 
+## Entrega de cada video (orden de Cristian, 30-nov-2026)
+- SIEMPRE, en TODOS los videos y sin que Cristian la pida, se entrega la PORTADA junto con el video: <nombre>.mp4 + <nombre>.png (portada) + <nombre>.txt, con el mismo nombre.
+- Portada: vertical 1080x1920, con el gancho del video en texto grande dentro del margen seguro, sin serie, parte ni número. Se hace con tools/miniatura.py.
+- Un video no se da por entregado sin su portada, ni se programa sin ella.
+
 ## Archivos
 - logos/: ícono, logo horizontal (oscuro/claro), nombre solo, foto de perfil, portada FB
 - fondos/atardecer-leonida.png: fondo ilustrado original de la marca (sin texto)
