@@ -1,10 +1,10 @@
 # Créditos de ElevenLabs
 
-Actualizado: 2026-11-30 09:37 UTC
+Actualizado: 2026-11-30 09:40 UTC
 
 - Plan: starter
-- Gastados: **5,662** de 34,215
-- Quedan: **28,553**
+- Gastados: **5,795** de 34,215
+- Quedan: **28,420**
 - Reinicia: 2026-12-22
 
 Caracteres en los audios guardados en voz/: 8,794 (26 audios)
