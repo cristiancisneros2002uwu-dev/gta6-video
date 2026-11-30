@@ -21,6 +21,16 @@ V2 — NUEVA ETAPA (orden de Cristian, 30-nov-2026; manda sobre lo que contradig
 - Personajes fijos: Flami (flamenco, el que sabe; frase: "Tranquilo, yo sé dónde está/n") y Gus (cocodrilo, el que la riega). Se suman invitados por video (guardia, alien, etc.), sin reemplazarlos. Dibujamos solo coches y lugares: nunca personas reales ni personajes de caricaturas famosas, y los coches de película con diseño propio (no copiar pintura ni calcas del original).
 - Facebook: en la descripción, link directo a la página del tema con UTM (?utm_source=facebook&utm_medium=social&utm_campaign=<nombre>) y el mismo link en un comentario fijado.
 - Cada video se entrega suelto (MP4 + portada PNG + .txt) para su va; ya no hace falta zip.
+- TEXTOS POR RED EN EL CHAT (orden de Cristian, 30-nov-2026): con CADA video, y SIEMPRE antes de programar, se le muestra a Cristian en el chat la descripción exacta y los hashtags de cada red (TikTok, Instagram, Facebook con su link, y YouTube con título y descripción). Nada se programa sin que él los haya visto. Lo mismo va en el .txt del video.
+
+CALENDARIO SEMANA 30-nov al 6-dic-2026 (V2 Lote 1; hora CDMX; orden de Cristian)
+| Día | Video A | Video B |
+|---|---|---|
+| Lun 30-nov | Paul Walker | 5 escondites con dinero |
+| Mar 1-dic | Scooby-Doo | 5 encuentros rarísimos |
+| Mié 2-dic | Abducción OVNI | 5 trucos para que la policía no te reconozca |
+| Jue 3-dic a Dom 6-dic | V2 Lote 2 (temas por aprobar) | V2 Lote 2 |
+Horarios por red: Video A a las 12:00 en TikTok, Instagram, Facebook y YouTube. Video B: TikTok 14:00; Instagram, Facebook y YouTube 19:30. TikTok y YouTube se programan en Metricool (con etiqueta de IA); Instagram con tarea programada de Windsor; Facebook sale solo por el compartido de Instagram y la tarea solo lo publica si no apareció en 10 minutos (nunca doble). Cristian NO sube a mano lo que ya está programado. Revisión de resultados: domingo 7-dic.
 
 PRODUCCIÓN DE VIDEOS (pipeline)
 Material
