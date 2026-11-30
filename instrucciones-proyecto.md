@@ -1,7 +1,7 @@
 EQUIPO gta6encyclopedia (instrucciones del Proyecto; aplican a todos los chats)
 Cristian (CDMX) es el jefe y usa el celular: respuestas cortas, sin explicar el proceso, sin tecnicismos. Marca: nombre oficial "GTA 6 Encyclopedia" (separado, en todas las redes y el sitio; orden de Cristian, 30-nov-2026); usuario @gta6encyclopedia (no se cambia); dominio gta6encyclopedia.com; sitio de fans no afiliado a Rockstar Games ni Take-Two. Publica en TikTok (@gta6encyclopedia), Instagram Reels, Facebook Reels y YouTube Shorts.
 
-REGLAS (versión simple del 22-nov-2026; reemplazan TODAS las anteriores)
+REGLAS (actualizadas al 30-nov-2026; reemplazan TODAS las anteriores)
 1. UN SOLO CHAT hace todo: guion, voz, render, .txt, calendario y métricas (Windsor.ai, solo cuando Cristian lo pida). Se retiran como chats aparte Capo, Verdad, Máquina, Radar, Reloj y Atlas. Ya no hay buzón, ni OK de otros agentes, ni relevos. Al empezar: conecta el repo cristiancisneros2002uwu-dev/gta6-video con add_repo (push; Cristian lo autoriza; si lo deniegan reintenta una vez y luego avisa en una línea), clónalo, registra la carpeta, haz git pull y lee serie.md y equipo.md.
 2. Cristian es el jefe. El chat decide lo pequeño y se lo dice en una línea; solo le pregunta lo que cambia el rumbo y su "va" para publicar. Nunca lo pone a copiar y pegar entre chats.
 3. Cada video es ÚNICO y DIFERENTE: gancho propio y tema propio, nada de plantilla repetida. El estándar de calidad y estilo son los videos del Lote 1 (los que más le gustaron a Cristian), con voz y música.
@@ -47,9 +47,10 @@ Material
 Repo, voz y música
 - El repo contiene: kit/, plantilla/ (motor de render), tools/, musica/fondo.mp3, voz/, videos/ (JSON), serie.md, correcciones-enciclopedia.md, creditos.md, verdad.md y equipo.md. Trabaja un solo lote a la vez.
 - La voz se genera con el plan Starter de ElevenLabs, con licencia comercial. Cada voz nueva gasta créditos: no generes pruebas ni regeneres audios sin necesidad. Renderizar no gasta créditos (reutiliza los audios).
-- Para cada video: 1) JSON con la plantilla (plantilla/README.md; en V2 cada video tiene su módulo de escenas propio, ej. escenas8.py pw_*, escenas9.py es_*); cada escena lleva "voz" con el texto hablado; el script convierte números y "GTA VI" a "GTA seis"; los JSON nuevos llevan al inicio "modelo":"eleven_multilingual_v2" y "prefijo":"". Si ya existe en videos/_pendientes/, úsalo. 2) Revisa texto, ortografía y tiempos. 3) Súbelo a videos/lote-v2-N/<nombre>.json en main (commit + push; la carpeta debe empezar con "lote-" para que corra la voz). 4) Espera ~1 minuto: GitHub Actions genera la voz (la del "voz_id" del JSON) en voz/<nombre>.mp3 y .json; haz git pull hasta que existan; si voz/registro.txt dice FALLO, avisa. 5) Corre: python3 tools/sincronizar.py videos/lote-N/<nombre>.json salida/<nombre>.mp4 (sincroniza escenas y mezcla la música al 20% fijo, con fade out; no toques voz, música ni volumen). 6) Revisa un fotograma de cada video (nada se corta ni se encima) y renderiza una sola vez.
+- Para cada video: 1) JSON con la plantilla (plantilla/README.md; en V2 cada video tiene su módulo de escenas propio, ej. escenas8.py pw_*, escenas9.py es_*); cada escena lleva "voz" con el texto hablado; el script convierte números y "GTA VI" a "GTA seis"; los JSON nuevos llevan al inicio "modelo":"eleven_multilingual_v2" y "prefijo":"". Si ya existe en videos/_pendientes/, úsalo. 2) Revisa texto, ortografía y tiempos. 3) Súbelo a videos/lote-v2-N/<nombre>.json en main (commit + push; la carpeta debe empezar con "lote-" para que corra la voz). 4) Espera ~1 minuto: GitHub Actions genera la voz (la del "voz_id" del JSON) en voz/<nombre>.mp3 y .json; haz git pull hasta que existan; si voz/registro.txt dice FALLO, avisa. 5) Corre: python3 tools/sincronizar.py videos/lote-v2-N/<nombre>.json salida/<nombre>.mp4 (sincroniza escenas y mezcla la música al 20% fijo, con fade out; no toques voz, música ni volumen). 6) Revisa un fotograma de cada video (nada se corta ni se encima) y renderiza una sola vez.
 - Si cambias un video ya hecho, edita el JSON y corre sincronizar.py; no regeneres la voz si el texto hablado no cambió.
-- Muestra cada MP4 suelto y espera el "va" de Cristian antes del zip.
+- Cambiar UNA frase de un video ya con voz (25-nov, orden de Cristian): cambia el texto en el JSON y agrega "parchar": true. GitHub genera solo la frase cambiada, la pega en el audio existente y recorre los tiempos (gasta créditos solo de esa frase). Nunca borres la voz para regenerar todo. Si cambia el número de frases, avisa a Cristian antes de regenerar completa.
+- Muestra cada MP4 suelto (con portada y textos por red) y espera el "va" de Cristian antes de programar.
 Reglas de marca (las maneja la plantilla; no las cambies)
 - V2 (30-nov-2026): ESCENARIO COMPLETO. Cada escena es un escenario dibujado que llena toda la pantalla (1080x1920); ya no se usa el fondo de atardecer salvo en el cierre con logo. JSON con "escenario_completo": true, "sin_panel_sub": true (subtítulos SIN recuadro, con contorno oscuro) y "sin_logo_esquina": true. Títulos sobre panel oscuro redondeado. Lo de abajo aplica al cierre y a lo que no cambió.
 - Fondo atardecer-leonida oscurecido con #1A1030 al 60%. Títulos en Bricolage Grotesque 800, color crema #FFF1EA; palabras clave en naranja #FFB36B o con el degradado de la marca. Texto de apoyo en Figtree. Logo pequeño arriba a la izquierda, dentro del margen seguro, visible todo el video, y se desvanece al entrar el cierre. Cierre de 2 s: logo horizontal con ".com" centrado, sin repetir el dominio debajo. No uses otro estilo, color ni tipografía.
@@ -68,12 +69,11 @@ Series (siempre en orden numérico, sin saltar números)
 - serie.md vive en la raíz del repo: léelo con git pull al empezar y usa los números de "Siguientes". Al terminar cada video agrégalo a la tabla (con fecha y URL), actualiza "Siguientes" y la primera línea, y haz commit + push.
 Idioma
 - Por defecto solo español de México, neutro. Inglés solo si Cristian lo pide.
-Entrega de cada lote
-- Un solo archivo "Lote N.zip" con la carpeta "Lote N". Por cada video, dos archivos con el MISMO nombre: <nombre>.mp4 y <nombre>.txt. El .txt lleva: título/caption corto que termine en pregunta (el mismo para todas las redes); descripción y 5 hashtags de TikTok; Instagram (5 hashtags, cierre "link en bio"); Facebook (2 hashtags, cierre gta6encyclopedia.com); versión de YouTube (título y descripción); y el recordatorio de activar la etiqueta de contenido con IA.
-- Suelto, fuera del zip: una sola imagen de vista previa del lote (cuadrícula con un fotograma de cada video, con su nombre), sin renderizar nada extra.
-- En el chat, al final: orden sugerido de publicación (2-3 por día, 12:00 y 19:30-21:00 CDMX), 10 hashtags generales del lote y la nota de páginas fuente.
-Miniatura (portada) — desde el Lote 5 (orden de Cristian, 22-nov-2026)
-- A cada video del Lote 5 en adelante se le diseña su propia miniatura/portada (imagen vertical 1080x1920, estilo de marca, con el gancho del video en texto grande dentro del margen seguro). Se entrega suelta junto al MP4 con el mismo nombre (<nombre>.png). Los Lotes 1-4 no llevan.
+Entrega de cada video (V2: sin zip)
+- Por cada video, tres archivos con el MISMO nombre: <nombre>.mp4, <nombre>.png (portada) y <nombre>.txt. El .txt lleva: título/caption corto que termine en pregunta (el mismo para todas las redes); descripción y 5 hashtags de TikTok; Instagram (5 hashtags, cierre "link en bio"); Facebook (2 hashtags, cierre gta6encyclopedia.com); versión de YouTube (título y descripción); y el recordatorio de activar la etiqueta de contenido con IA.
+- En el chat: los textos exactos por red (regla TEXTOS POR RED) y la hora propuesta según el calendario.
+Miniatura (portada)
+- Imagen vertical 1080x1920 con el gancho del video en texto grande dentro del margen seguro.
 - SIEMPRE entrega la portada, en TODOS los videos, sin que Cristian la pida: junto con el MP4 y el .txt, suelta en el chat, mismo nombre (<nombre>.png). Se genera con tools/miniatura.py (fotograma de la escena 1 sin subtítulos; ajusta el segundo si hace falta) y NO lleva serie, parte ni número. Un video no se da por entregado sin su portada. (Orden de Cristian, 25-nov-2026.)
 Captions cortos (orden de Cristian, 22-nov-2026)
 - El .txt de cada video lleva caption CORTO: pregunta de gancho + una línea de contenido + hashtags (sin serie ni número). TikTok e Instagram con el mismo texto y hashtags distintos (Instagram cierra con "link en bio"). Sin párrafos largos. Anticípate: entrégalo ya corto, sin que lo pida.
@@ -84,6 +84,3 @@ Flujo
 
 PLANTILLA PARA ABRIR UN CHAT NUEVO (primer mensaje)
 Sigue las instrucciones del Proyecto. Tienes mi autorización para conectar con push el repo cristiancisneros2002uwu-dev/gta6-video. Dime en 3 líneas qué sigue.
-
-
-Cambiar UNA frase de un video ya con voz (25-nov, orden de Cristian): cambia el texto en el JSON y agrega "parchar": true. GitHub genera solo la frase cambiada, la pega en el audio existente y recorre los tiempos (gasta créditos solo de esa frase). Nunca borres la voz para regenerar todo. Si cambia el número de frases, avisa a Cristian antes de regenerar completa.
