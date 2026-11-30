@@ -1,7 +1,7 @@
 {
  "modelo": "eleven_multilingual_v2",
  "prefijo": "",
- "titulo": "El coche de Paul Walker escondido en GTA VI (V2 · escenario completo)",
+ "titulo": "El coche de Paul Walker escondido en GTA VI (V2 · escenario completo) · voz Isaac",
  "escenas": [
   {
    "tipo": "cartoon",
@@ -45,8 +45,8 @@
   }
  ],
  "cola": 1.6,
- "sin_panel_sub": false,
+ "sin_panel_sub": true,
  "sin_logo_esquina": true,
- "voz_id": "pNInz6obpgDQGcFmaJgB",
+ "voz_id": "QmPfzE500cXXHM9uQKGc",
  "escenario_completo": true
 }
