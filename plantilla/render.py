@@ -1110,12 +1110,12 @@ def frame(st, sc, t):
                 wl = Image.new('RGBA', (W, H), (255, 255, 255, 0)); wl.putalpha(hl)
                 content.alpha_composite(wl)
         # salida: desliza a la izquierda y se desvanece
-        if t > dur - .3:
+        if t > dur - .3 and not OPT.get('completo'):
             q = ease_out((t - (dur - .3)) / .3)
             content.putalpha(content.getchannel('A').point(lambda v: int(v * (1 - q))))
             sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); comp(sh, content, int(-140 * q), 0); content = sh
     # entrada: el contenido llega desde la derecha
-    if s.get('_i', 0) > 0 and t < .35:
+    if s.get('_i', 0) > 0 and t < .35 and not (OPT.get('completo') and s['tipo'] != 'end'):
         q = ease_out(t / .35)
         sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); comp(sh, content, int(160 * (1 - q)), 0); content = sh
     fr.alpha_composite(content)
@@ -1131,7 +1131,7 @@ def frame(st, sc, t):
 
 def render(spec_path, out_path=None, preview=None):
     spec = json.load(open(spec_path, encoding='utf-8'))
-    OPT['sin_panel'] = bool(spec.get('sin_panel_sub')); OPT['sin_logo'] = bool(spec.get('sin_logo_esquina'))
+    OPT['sin_panel'] = bool(spec.get('sin_panel_sub')); OPT['sin_logo'] = bool(spec.get('sin_logo_esquina')); OPT['completo'] = bool(spec.get('escenario_completo'))
     st, scenes, total = build(spec)
     out_path = out_path or os.path.splitext(spec_path)[0] + '.mp4'
     if preview:

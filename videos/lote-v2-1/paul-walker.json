@@ -3,16 +3,50 @@
  "prefijo": "",
  "titulo": "El coche de Paul Walker escondido en GTA VI (V2 · escenario completo)",
  "escenas": [
-  {"tipo": "cartoon", "accion": "pw_hook", "dur": 3.4, "voz": "¿Sabías que el coche de Paul Walker está escondido en GTA VI?"},
-  {"tipo": "cartoon", "accion": "pw_mapa", "dur": 3.6, "voz": "Está en una villa de Vespucci Island, cerca de Vice Beach."},
-  {"tipo": "cartoon", "accion": "pw_entra", "dur": 3.2, "voz": "Entra a la villa y ábrete paso hasta el garaje."},
-  {"tipo": "cartoon", "accion": "pw_puente", "dur": 3.0, "voz": "Rompe la ventana del coche y hazle puente."},
-  {"tipo": "cartoon", "accion": "pw_cajuela", "dur": 3.6, "voz": "Ya es tuyo. Pero ojo: abre la cajuela con cuidado."},
-  {"tipo": "cartoon", "accion": "pw_pregunta", "dur": 4.2, "voz": "Hay una serpiente esperándote. ¿Tú qué coche de película buscarías?"},
-  {"tipo": "end", "dur": 2.0}
+  {
+   "tipo": "cartoon",
+   "accion": "pw_hook",
+   "dur": 3.4,
+   "voz": "¿Sabías que el coche de Paul Walker está escondido en GTA VI?"
+  },
+  {
+   "tipo": "cartoon",
+   "accion": "pw_mapa",
+   "dur": 3.6,
+   "voz": "Está en una villa de Vespucci Island, cerca de Vice Beach."
+  },
+  {
+   "tipo": "cartoon",
+   "accion": "pw_entra",
+   "dur": 3.2,
+   "voz": "Entra a la villa y ábrete paso hasta el garaje."
+  },
+  {
+   "tipo": "cartoon",
+   "accion": "pw_puente",
+   "dur": 3.0,
+   "voz": "Rompe la ventana del coche y hazle puente."
+  },
+  {
+   "tipo": "cartoon",
+   "accion": "pw_cajuela",
+   "dur": 3.6,
+   "voz": "Ya es tuyo. Pero ojo: abre la cajuela con cuidado."
+  },
+  {
+   "tipo": "cartoon",
+   "accion": "pw_pregunta",
+   "dur": 4.2,
+   "voz": "Hay una serpiente esperándote. ¿Tú qué coche de película buscarías?"
+  },
+  {
+   "tipo": "end",
+   "dur": 2.0
+  }
  ],
  "cola": 1.6,
  "sin_panel_sub": false,
  "sin_logo_esquina": true,
- "voz_id": "pNInz6obpgDQGcFmaJgB"
+ "voz_id": "pNInz6obpgDQGcFmaJgB",
+ "escenario_completo": true
 }
