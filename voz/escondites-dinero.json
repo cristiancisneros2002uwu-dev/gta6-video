@@ -1,0 +1,42 @@
+{
+ "voz_id": "QmPfzE500cXXHM9uQKGc",
+ "modelo": "eleven_multilingual_v2",
+ "caracteres": 382,
+ "frases": [
+  {
+   "texto": "¿Cinco escondites con dinero que casi nadie encuentra?",
+   "inicio": 0.0,
+   "fin": 2.856
+  },
+  {
+   "texto": "Uno: detrás del loro de Three Sheets hay mil trescientos dólares.",
+   "inicio": 3.181,
+   "fin": 7.43
+  },
+  {
+   "texto": "Dos: el laboratorio de cangrejos esconde una caja fuerte.",
+   "inicio": 7.814,
+   "fin": 11.459
+  },
+  {
+   "texto": "Tres: la carta dorada de Belville vale seis mil.",
+   "inicio": 11.842,
+   "fin": 15.43
+  },
+  {
+   "texto": "Cuatro: los naufragios de Kenton pagan hasta cuatro mil.",
+   "inicio": 16.034,
+   "fin": 19.842
+  },
+  {
+   "texto": "Cinco: barco que explota, paquetes que pitan. Ojo con los tiburones.",
+   "inicio": 20.12,
+   "fin": 25.31
+  },
+  {
+   "texto": "Guárdalo. ¿Cuál vas primero?",
+   "inicio": 25.589,
+   "fin": 27.632
+  }
+ ]
+}
