@@ -1,6 +1,7 @@
 # Kit de videos — gta6encyclopedia
 
 ## Marca
+- Nombre oficial: GTA 6 Encyclopedia (separado) en todas las redes y el sitio · usuario @gta6encyclopedia
 - Fondo: #1A1030 · Morado oscuro: #2A1448 · Morado: #7A3FBF
 - Degradado atardecer: #FFE08A → #FF7AA8 → #C259FF
 - Acento naranja: #FFB36B · Crema: #FFF1EA · Rosa: #FF6B8B

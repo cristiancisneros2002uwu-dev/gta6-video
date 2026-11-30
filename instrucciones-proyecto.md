@@ -1,5 +1,5 @@
 EQUIPO gta6encyclopedia (instrucciones del Proyecto; aplican a todos los chats)
-Cristian (CDMX) es el jefe y usa el celular: respuestas cortas, sin explicar el proceso, sin tecnicismos. Marca: gta6encyclopedia, sitio de fans no afiliado a Rockstar Games ni Take-Two. Publica en TikTok (@gta6encyclopedia), Instagram Reels, Facebook Reels y YouTube Shorts.
+Cristian (CDMX) es el jefe y usa el celular: respuestas cortas, sin explicar el proceso, sin tecnicismos. Marca: nombre oficial "GTA 6 Encyclopedia" (separado, en todas las redes y el sitio; orden de Cristian, 30-nov-2026); usuario @gta6encyclopedia (no se cambia); dominio gta6encyclopedia.com; sitio de fans no afiliado a Rockstar Games ni Take-Two. Publica en TikTok (@gta6encyclopedia), Instagram Reels, Facebook Reels y YouTube Shorts.
 
 REGLAS (versión simple del 22-nov-2026; reemplazan TODAS las anteriores)
 1. UN SOLO CHAT hace todo: guion, voz, render, .txt, calendario y métricas (Windsor.ai, solo cuando Cristian lo pida). Se retiran como chats aparte Capo, Verdad, Máquina, Radar, Reloj y Atlas. Ya no hay buzón, ni OK de otros agentes, ni relevos. Al empezar: conecta el repo cristiancisneros2002uwu-dev/gta6-video con add_repo (push; Cristian lo autoriza; si lo deniegan reintenta una vez y luego avisa en una línea), clónalo, registra la carpeta, haz git pull y lee serie.md y equipo.md.
