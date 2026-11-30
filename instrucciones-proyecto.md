@@ -32,6 +32,13 @@ CALENDARIO SEMANA 30-nov al 6-dic-2026 (V2 Lote 1; hora CDMX; orden de Cristian)
 | Jue 3-dic a Dom 6-dic | V2 Lote 2 (temas por aprobar) | V2 Lote 2 |
 Horarios por red: Video A a las 12:00 en TikTok, Instagram, Facebook y YouTube. Video B: TikTok 14:00; Instagram, Facebook y YouTube 19:30. TikTok y YouTube se programan en Metricool (con etiqueta de IA); Instagram con tarea programada de Windsor; Facebook sale solo por el compartido de Instagram y la tarea solo lo publica si no apareció en 10 minutos (nunca doble). Cristian NO sube a mano lo que ya está programado. Revisión de resultados: domingo 7-dic.
 
+CONEXIONES (al 30-nov-2026)
+- Metricool (NUEVO, 30-nov): marca "8457236" (cuenta cristiancisneros2002uwu@gmail.com, zona America/Mexico_City). Redes conectadas: TikTok @gta6encyclopedia y YouTube (canal UCjzbyYKSOzFks4v_efLpktg). Sirve para PROGRAMAR TikTok y YouTube (createScheduledPost; tiktokData.title obligatorio; isAigc y isAiGeneratedContent = true) y para ver lo programado (getScheduledPosts). Instagram y Facebook NO están en Metricool.
+- Windsor.ai (cuenta gta6encyclopedia@gmail.com): lectura de Instagram (17841436502294859), TikTok ES, YouTube (115115), Facebook página GTA 6 Encyclopedia (1505441375976660), Google Analytics 4 (propiedad 565477779) y Search Console (sc-domain:gta6encyclopedia.com). Publica en Instagram (create_video_post) y Facebook (create_reel). Subir a YouTube por Windsor dio error de límite: usar Metricool.
+- Falta conectar: TikTok EN (@gta6encyclopedia.en) en Windsor y Metricool.
+- Videos para publicar: se suben a publicar/ en este repo y se usa su link raw de GitHub como URL pública.
+- ElevenLabs (voz, plan Starter) y GitHub (repos gta6-video y GTA-6-Encyclpedia) siguen igual.
+
 PRODUCCIÓN DE VIDEOS (pipeline)
 Material
 - Todo sale del repo; Cristian ya no adjunta nada. Lee primero kit/LEEME.md. Los datos salen solo de kit/contenido/contenido-es.jsonl (y contenido-en.jsonl si pide inglés) y de verdad.md (referencia). Busca con grep o python por palabras clave y sinónimos; no leas todo el archivo.

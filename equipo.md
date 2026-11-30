@@ -14,3 +14,4 @@ Bitácora
 - 2026-11-22 (orden de Cristian, 17:05): desde el Lote 5 cada video lleva miniatura diseñada (<nombre>.png); captions siempre cortos. Detalle en instrucciones-proyecto.md.
 - 2026-11-25 (orden de Cristian): SIEMPRE entregar la portada (<nombre>.png) junto con cada video y su .txt, sin que la pida.
 - 2026-11-30 (orden de Cristian): V2. Se descartan los videos viejos no publicados; solo temas nuevos con la fórmula premio / lista de 5. Escenario completo (sin atardecer), subtítulos sin recuadro, voz Isaac (mexicana). 2 videos diarios: A 12:00 en todas; B TikTok 14:00 y las demás 19:30. El chat publica YouTube/Instagram/Facebook con Windsor tras el va de Cristian; TikTok lo sube él. Detalle en instrucciones-proyecto.md (bloque V2).
+- 2026-11-30: se conectó Metricool (marca 8457236) con TikTok y YouTube para programar publicaciones; Instagram y Facebook se publican por Windsor.ai. Detalle en instrucciones-proyecto.md (CONEXIONES).
