@@ -1,4 +1,4 @@
-Última actualización 27-nov: cuarto secreto de Lake Tallaloko (caricatura) entregado con voz, texto y portada. Antes: 26-nov: patrulla Tempesta de Vice Beach (caricatura) entregada con voz, texto y portada. Antes: Rolex arcoíris de Casanova Island (caricatura) entregado con voz, texto y portada. Antes: 25-nov: Controles ocultos (caricatura, PS5 y Xbox) listo para publicar a las 12:00. Antes: 23-nov: Portales Multidimensionales P1 (caricatura, ES + EN) listo para publicar. Antes: cierre de 14 videos (22-nov): corregidos con líneas de Verdad Lucía P1-P4, Gratis P1, ¿Se puede? #1, Dinero P2-P4, Errores #1, Secretos #1, Datos #1 y Top 5 #1 (versión sin ranking). Esperan OK de Verdad al MP4 y va de Cristian para publicar.
+Última actualización 30-nov: V2 Lote 1 en curso (escenario completo, voz Isaac). Hechos: Paul Walker y 5 escondites con dinero. Antes: 27-nov cuarto secreto de Lake Tallaloko.
 
 # serie.md — gta6encyclopedia
 
@@ -27,8 +27,12 @@ Regla interna: serie y número son SOLO para organizarnos; nunca salen en pantal
 | Gratis — Gratis en GTA VI | Parte 4 | Rolex arcoíris en Casanova Island: casa sin alarma, piso de arriba, habitación izquierda (caricatura Flami y Gus; videos/lote-8/rolex-casanova.json; sin serie/número en pantalla) | 2026-11-26 |
 | Gratis — Gratis en GTA VI | Parte 5 | Patrulla Pegassi Police Tempesta en la comisaría de Vice Beach, clonador de llaves (caricatura Flami y Gus; videos/lote-9/patrulla-tempesta.json; sin serie/número en pantalla) | 2026-11-26 |
 | Secretos y easter eggs | #2 | El cuarto secreto de los $70,000 en Lake Tallaloko: Poppers de Watson Bay, correo de Marcus, casa junto al lago, código 7304 (caricatura Flami y Gus; videos/lote-10/cuarto-tallaloko.json; sin serie/número en pantalla) | 2026-11-27 |
+| V2 · Premio | #1 | El coche de Paul Walker (Eclipse verde) en una villa de Vespucci Island; serpiente en la cajuela (videos/lote-v2-1/paul-walker.json) | 2026-11-30 |
+| V2 · Lista de 5 | #1 | 5 escondites con dinero: loro $1,300, lab de cangrejos ~$1,000, carta dorada $6,000 (Belville), naufragios hasta $4,000, paquetes del mar $1,500-2,000 (videos/lote-v2-1/escondites-dinero.json) | 2026-11-30 |
 
 ## Siguientes
+- V2 Lote 1 pendientes (en este orden): Scooby-Doo (premio), 5 encuentros rarísimos (lista), Abducción OVNI (premio), 5 trucos para que la policía no te reconozca (lista).
+- Las series viejas de abajo quedan en pausa (V2, 30-nov): los videos hechos y no publicados se descartaron.
 - Dinero: Parte 5
 - Gratis: Parte 6
 - Lucía: Parte 5 (prepara la casa antes de que salga, Capítulo 1)

@@ -1,3 +1,9 @@
+## V2 (30-nov-2026, decisión de Cristian con datos de la semana 23-29 nov)
+- Qué pegó: Thrax (premio famoso, viral en Facebook), 5 ajustes y Controles (listas de 5 con GUÁRDALO). Qué no: Dinero P3 ("no pierdas"), Tempesta, Top 5 sin premio claro.
+- Horario: A 12:00 en las 4 redes; B TikTok 14:00, Instagram/Facebook/YouTube 19:30. TikTok rinde a mediodía (749 vs 275 de noche, n=5); Instagram parejo; Facebook es lotería (2 boletos diarios); YouTube ~1,200 por video, subir todo.
+- Facebook es la única red que manda visitas al sitio (205 en la semana): link directo con UTM en descripción + comentario fijado.
+- Revisar en 7 días (7-dic) con Windsor: vistas por red, guardados+compartidos por 1,000 vistas, seguidores, visitas por red en GA4 y si Google se recupera (sitemap corregido el 30-nov: 851 páginas).
+
 # estrategia.md — decisiones de Marketing y Growth para el chat de videos
 Actualizado: 22-nov-2026 (v2, con Search Console). Lo escribe el Director de Marketing. El chat de videos lo lee al empezar cada lote y lo aplica desde el Lote 5. Lotes 1-4 se publican tal cual.
 

@@ -51,3 +51,9 @@ texto Figtree, ícono arriba a la izquierda dentro del margen seguro, zona segur
 No uses en textos, voz ni subtítulos: droga, sexo, desnudo, matar, sangre ni armas de fuego explícitas
 (pistola, rifle, escopeta). Alternativas: "mercancía", "relación cercana", "eliminar", "armas".
 render.py revisa el JSON antes de renderizar y se detiene si encuentra alguna (lista PROHIBIDAS).
+
+## V2 (30-nov-2026): escenario completo
+- JSON: "escenario_completo": true, "sin_panel_sub": true, "sin_logo_esquina": true, "voz_id": "QmPfzE500cXXHM9uQKGc" (Isaac).
+- Cada video tiene su módulo de escenas con fondos de 1080x1920 (lleno(fr, bg) en vez de fondo()): escenas8.py (pw_*, Paul Walker), escenas9.py (es_*, 5 escondites). El prefijo de "accion" decide el módulo en render.py (scene_cartoon).
+- Con escenario_completo no hay fundido al fondo de atardecer entre escenas (solo el barrido de marca); el atardecer queda solo en el cierre "end".
+- titulo() de escenas8 pone el título sobre panel oscuro; el piso de los personajes sigue en G (1165) y los subtítulos van debajo (sin recuadro, con contorno).
