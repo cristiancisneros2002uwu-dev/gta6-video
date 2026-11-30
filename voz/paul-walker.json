@@ -1,0 +1,37 @@
+{
+ "voz_id": "pNInz6obpgDQGcFmaJgB",
+ "modelo": "eleven_multilingual_v2",
+ "caracteres": 332,
+ "frases": [
+  {
+   "texto": "¿Sabías que el coche de Paul Walker está escondido en GTA seis?",
+   "inicio": 0.0,
+   "fin": 4.087
+  },
+  {
+   "texto": "Está en una villa de Vespucci Island, cerca de Vice Beach.",
+   "inicio": 4.365,
+   "fin": 8.278
+  },
+  {
+   "texto": "Entra a la villa y ábrete paso hasta el garaje.",
+   "inicio": 8.603,
+   "fin": 11.796
+  },
+  {
+   "texto": "Rompe la ventana del coche y hazle puente.",
+   "inicio": 12.121,
+   "fin": 14.524
+  },
+  {
+   "texto": "Ya es tuyo. Pero ojo: abre la cajuela con cuidado.",
+   "inicio": 14.675,
+   "fin": 19.04
+  },
+  {
+   "texto": "Hay una serpiente esperándote. ¿Tú qué coche de película buscarías?",
+   "inicio": 19.284,
+   "fin": 23.823
+  }
+ ]
+}
