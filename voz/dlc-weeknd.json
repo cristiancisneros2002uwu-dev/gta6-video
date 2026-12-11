@@ -1,0 +1,42 @@
+{
+ "voz_id": "QmPfzE500cXXHM9uQKGc",
+ "modelo": "eleven_multilingual_v2",
+ "caracteres": 361,
+ "frases": [
+  {
+   "texto": "¿Ya preparaste tu cartera?",
+   "inicio": 0.0,
+   "fin": 1.509
+  },
+  {
+   "texto": "El primer DLC de GTA seis podría venir en camino.",
+   "inicio": 1.683,
+   "fin": 5.108
+  },
+  {
+   "texto": "The Weeknd abrió los Game Awards cantando My Only Vice, la canción del final del juego,",
+   "inicio": 5.492,
+   "fin": 11.006
+  },
+  {
+   "texto": "y GTA seis se llevó Juego del Año.",
+   "inicio": 11.18,
+   "fin": 13.816
+  },
+  {
+   "texto": "Ya se reportó que Rockstar planea expansiones, pero aún no hay fecha.",
+   "inicio": 14.199,
+   "fin": 18.286
+  },
+  {
+   "texto": "Y ojo: la mansión real de The Weeknd ya está en el juego.",
+   "inicio": 18.727,
+   "fin": 22.558
+  },
+  {
+   "texto": "¿Qué personaje quieres en el DLC?",
+   "inicio": 22.802,
+   "fin": 24.985
+  }
+ ]
+}
