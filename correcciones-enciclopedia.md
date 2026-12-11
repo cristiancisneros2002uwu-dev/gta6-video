@@ -52,3 +52,23 @@ Fuentes: medios y guías reconocidos (PowerPyx, VGC, GTABase, PC Gamer, Beebom, 
 | V24 | Lucía P4 | Tip 3 "págalo todo, sube mucho"; tip 5 "antes de un robo largo, súbela"; zoológico | CORREGIR: tips 3 y 5 sin fuente; tip 1 (cambiar a Lucía) una sola fuente; VGC no lo cuenta como beneficio |
 | V25 | Menú de relación (Lucía P1) | ¿Dónde se ve el nivel? | VGC y PlayDay: menú Jason y Lucia (botón táctil + bumpers) o mantener derecha en la cruceta; no es una "pestaña del menú de pausa" |
 
+
+## Mega actualización del sitio (11-dic-2026)
+
+Fuentes cruzadas: Rockstar Support (parches), VGC, Variety, KeenGamer, Insider Gaming, GTABase, PC Gamer, Dexerto, GamesFuze, AlcastHQ, AllThings.how, Wikily, GameLeap, Beebom, MeowDB, TheLoadout. Regla: 2 fuentes = Oficial; 1 fuente = «Reportado por jugadores».
+
+| Dato | Qué decía el sitio | Qué dicen las fuentes | Qué se hizo |
+|---|---|---|---|
+| Total de misiones | 122 numeradas (y 124 en Primeros pasos) | 91 misiones principales en 5 capítulos (22/11/26/25/7): Dexterto, esports.gg, GamerBlurb, GamesFuze, GameBrief. Otras listas dan 93-109 porque suman tareas cortas | Renumerado a «N de 91»; las 34 páginas que no están en la lista quedan como «Tarea de historia». Resuelve V2 |
+| Número de misión de cada página | «Misión 45 de 122» (Afternoon Delight) | Afternoon Delight = 32 de 91 (GamesFuze); el orden exacto varía un poco entre listas | Se usa el orden de GamesFuze; en videos seguir sin decir números |
+| Finales | No había página | GTABase: 5 finales (peor a mejor). Otras listas dicen 6 o 7 porque separan variantes de escena | Página nueva /misiones/finales/ con 5; la cifra de 2,000,000 en Family Savings marcada «reportado por jugadores» (una fuente directa) |
+| Laird 350 (estadísticas) | 6.5 / 8.0 / 4.5 / 7.5 | Tarjeta de la tienda (AllThings): 6.5 / 8.8 / 3.6 / 8.4; GamesFuze: igual que el sitio | Se deja lo del sitio (coincide con GamesFuze); falta confirmar jugando |
+| Precios de armas | Casi ninguna ficha tenía precio | 23 precios coinciden en 2 fuentes; el resto solo en GamesFuze | Precio agregado a cada ficha; los de una sola fuente llevan «reportado por jugadores» (* en la tabla) |
+| Descuentos en la primera tienda | — | Chuck's Tackle & Shot (Key Lento): 10% menos casi todo; Mediator y Moreland 850 a mitad de precio (AllThings, Wikily) | Agregado en /armas/ |
+| Comprar autos | «precio y rendimiento se añadirán cuando las guías los publiquen» | No se compran: se roban y se registran con WAiNK desde el Cap. 2 (GTABase, GamerBlurb, TheClick). Barcos y aeronaves no se registran ni se venden (GTABase, esports.gg) | Texto reemplazado en 232 fichas ES y 232 EN |
+| Velocidad de autos | — | Rockstar no publica km/h; el juego usa barras de 0 a 10. Thrax 8.7 y Thrax de Andrew Node 9.2 (Beebom, GameLeap); el resto del top 30 solo GameLeap | Top 30 publicado; marcado con * lo de una fuente |
+| Pennywise (horario) | — | 22:00-2:00 (TheLoadout, Vice) vs 2:00-4:00 (NoobFeed) | Se dice «de noche, entre las 22:00 y las 4:00» |
+| The Truth Is Out There | «Descripción vaga; método no confirmado» | OVNI al noroeste del Starlet Motel (V3). MeowDB dice que es un fantasma en la carretera del Mount Kalaga | Se usa V3 (4 fuentes) |
+| Efectivo / casa de Key Lento | «se pierden tras Recalibration» | Efectivo: al empezar Tourist Trap (V5) | Corregido en Primeros pasos ES/EN |
+| Randy | Car Service lo desbloquea | Steal the Zorrusso for Randy (V4) | Corregido en Car Service |
+| Ventas | — | Oficial: 32.5 M antes del lanzamiento y 3,790 M USD el día 1 (Take-Two). Estimado no oficial: ~58.5 M a fin de noviembre (GameDiscoverCo) | Noticia: solo lo oficial como cifra; el estimado se dice como estimado |
