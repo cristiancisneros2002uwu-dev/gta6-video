@@ -59,7 +59,7 @@ Fuentes cruzadas: Rockstar Support (parches), VGC, Variety, KeenGamer, Insider G
 
 | Dato | Qué decía el sitio | Qué dicen las fuentes | Qué se hizo |
 |---|---|---|---|
-| Total de misiones | 122 numeradas (y 124 en Primeros pasos) | 91 misiones principales en 5 capítulos (22/11/26/25/7): Dexterto, esports.gg, GamerBlurb, GamesFuze, GameBrief. Otras listas dan 93-109 porque suman tareas cortas | Renumerado a «N de 91»; las 34 páginas que no están en la lista quedan como «Tarea de historia». Resuelve V2 |
+| Total de misiones | 122 numeradas (y 124 en Primeros pasos) | 91 misiones principales en 5 capítulos (22/11/26/25/7): Dexerto, esports.gg, GamerBlurb, GamesFuze, GameBrief. Otras listas dan 93-109 porque suman tareas cortas | Renumerado a «N de 91»; las 34 páginas que no están en la lista quedan como «Tarea de historia». Resuelve V2 |
 | Número de misión de cada página | «Misión 45 de 122» (Afternoon Delight) | Afternoon Delight = 32 de 91 (GamesFuze); el orden exacto varía un poco entre listas | Se usa el orden de GamesFuze; en videos seguir sin decir números |
 | Finales | No había página | GTABase: 5 finales (peor a mejor). Otras listas dicen 6 o 7 porque separan variantes de escena | Página nueva /misiones/finales/ con 5; la cifra de 2,000,000 en Family Savings marcada «reportado por jugadores» (una fuente directa) |
 | Laird 350 (estadísticas) | 6.5 / 8.0 / 4.5 / 7.5 | Tarjeta de la tienda (AllThings): 6.5 / 8.8 / 3.6 / 8.4; GamesFuze: igual que el sitio | Se deja lo del sitio (coincide con GamesFuze); falta confirmar jugando |
