@@ -72,3 +72,10 @@ Fuentes cruzadas: Rockstar Support (parches), VGC, Variety, KeenGamer, Insider G
 | Efectivo / casa de Key Lento | «se pierden tras Recalibration» | Efectivo: al empezar Tourist Trap (V5) | Corregido en Primeros pasos ES/EN |
 | Randy | Car Service lo desbloquea | Steal the Zorrusso for Randy (V4) | Corregido en Car Service |
 | Ventas | — | Oficial: 32.5 M antes del lanzamiento y 3,790 M USD el día 1 (Take-Two). Estimado no oficial: ~58.5 M a fin de noviembre (GameDiscoverCo) | Noticia: solo lo oficial como cifra; el estimado se dice como estimado |
+
+## Limpieza tras la caída en Google (11-dic-2026, madrugada)
+
+- Search Console: del 20 al 26-nov hasta 11,400 apariciones diarias; desde el 27-nov, 10 a 20. Sin acciones manuales ni problemas de seguridad (capturas de Cristian). El 23-nov se habían agregado al sitemap 613 páginas casi vacías; se quitaron el 30-nov.
+- Se convirtieron en redirección a su categoría 538 fichas casi vacías: 464 de autos (ES/EN), 46 de armas cuerpo a cuerpo y explosivos, y 28 de lugares, mapa, radio y gatos. Ya no salen en el kit.
+- Las 74 misiones en inglés que estaban ocultas ya tienen la guía completa traducida y están abiertas a Google. Sitemap: 927 URL.
+- Concesionarios (la búsqueda que más traía, "gta 6 car dealership"): se agregó la respuesta de que los autos no se compran, se roban y se registran.
