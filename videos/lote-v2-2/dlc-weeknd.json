@@ -1,0 +1,20 @@
+{
+ "modelo": "eleven_multilingual_v2",
+ "prefijo": "",
+ "titulo": "¿Primer DLC de GTA 6? The Weeknd en los Game Awards (V2 Lote 2 · escenario completo · voz Isaac)",
+ "escenas": [
+  {"tipo": "cartoon", "accion": "dl_hook", "dur": 2.6, "voz": "¿Ya preparaste tu cartera?"},
+  {"tipo": "cartoon", "accion": "dl_persec", "dur": 3.6, "voz": "El primer DLC de GTA 6 podría venir en camino."},
+  {"tipo": "cartoon", "accion": "dl_show", "dur": 5.4, "voz": "The Weeknd abrió los Game Awards cantando My Only Vice, la canción del final del juego,"},
+  {"tipo": "cartoon", "accion": "dl_trofeo", "dur": 2.6, "voz": "y GTA 6 se llevó Juego del Año."},
+  {"tipo": "cartoon", "accion": "dl_planes", "dur": 4.4, "voz": "Ya se reportó que Rockstar planea expansiones, pero aún no hay fecha."},
+  {"tipo": "cartoon", "accion": "dl_mansion", "dur": 3.6, "voz": "Y ojo: la mansión real de The Weeknd ya está en el juego."},
+  {"tipo": "cartoon", "accion": "dl_cierre", "dur": 2.8, "voz": "¿Qué personaje quieres en el DLC?"},
+  {"tipo": "end", "dur": 2.0}
+ ],
+ "cola": 1.4,
+ "sin_panel_sub": true,
+ "sin_logo_esquina": true,
+ "escenario_completo": true,
+ "voz_id": "QmPfzE500cXXHM9uQKGc"
+}
