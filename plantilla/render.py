@@ -694,6 +694,9 @@ def saltito(t, v=11., a=16.): return abs(math.sin(t * v)) * a
 
 def scene_cartoon(s, st):
     if s['accion'].startswith('p_'): return scene_portal(s, st)
+    if s['accion'][:3] == 'dl_':
+        import escenas2, escenas4, escenas6, escenas7, escenas8, escenas10; escenas2.R = escenas4.R = escenas6.R = escenas7.R = escenas8.R = escenas10.R = sys.modules[__name__]
+        return getattr(escenas10, s['accion'])(s)
     if s['accion'][:3] == 'es_':
         import escenas2, escenas4, escenas7, escenas8, escenas9; escenas2.R = escenas4.R = escenas7.R = escenas8.R = escenas9.R = sys.modules[__name__]
         return getattr(escenas9, s['accion'])(s)

@@ -1,4 +1,4 @@
-Última actualización 30-nov: V2 Lote 1 en curso (escenario completo, voz Isaac). Hechos: Paul Walker y 5 escondites con dinero. Antes: 27-nov cuarto secreto de Lake Tallaloko.
+Última actualización 11-dic: V2 Lote 2 arrancó con ¿Primer DLC de GTA 6? (The Weeknd, Game Awards). Antes: 30-nov Paul Walker y 5 escondites con dinero.
 
 # serie.md — gta6encyclopedia
 
@@ -29,6 +29,7 @@ Regla interna: serie y número son SOLO para organizarnos; nunca salen en pantal
 | Secretos y easter eggs | #2 | El cuarto secreto de los $70,000 en Lake Tallaloko: Poppers de Watson Bay, correo de Marcus, casa junto al lago, código 7304 (caricatura Flami y Gus; videos/lote-10/cuarto-tallaloko.json; sin serie/número en pantalla) | 2026-11-27 |
 | V2 · Premio | #1 | El coche de Paul Walker (Eclipse verde) en una villa de Vespucci Island; serpiente en la cajuela (videos/lote-v2-1/paul-walker.json) | 2026-11-30 |
 | V2 · Lista de 5 | #1 | 5 escondites con dinero: loro $1,300, lab de cangrejos ~$1,000, carta dorada $6,000 (Belville), naufragios hasta $4,000, paquetes del mar $1,500-2,000 (videos/lote-v2-1/escondites-dinero.json) | 2026-11-30 |
+| V2 · Noticia | #1 | ¿Primer DLC de GTA 6? The Weeknd abrió los Game Awards (My Only Vice), GTA 6 Juego del Año, expansiones reportadas sin fecha, mansión real en Peacock Estates; explosiones y persecución; cantante como silueta genérica (videos/lote-v2-2/dlc-weeknd.json) | 2026-12-11 |
 
 ## Siguientes
 - V2 Lote 1 pendientes (en este orden): Scooby-Doo (premio), 5 encuentros rarísimos (lista), Abducción OVNI (premio), 5 trucos para que la policía no te reconozca (lista).
